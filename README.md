@@ -11,6 +11,8 @@
 <p align="center">
   <a href="https://github.com/lan134342/Coal/releases/latest">下载 Coal.exe (Windows x64)</a>
   &nbsp;·&nbsp;
+  <a href="#宣传片">官方宣传片</a>
+  &nbsp;·&nbsp;
   <a href="#互动方式">互动方式</a>
   &nbsp;·&nbsp;
   <a href="#从源码构建">从源码构建</a>
@@ -19,6 +21,12 @@
 </p>
 
 ---
+
+## 宣传片
+
+https://github.com/user-attachments/assets/fcf46575-304d-4469-b2aa-03e94944c677
+
+> 62 秒一镜到底无缝循环宣传片（由煤球原生 C++ 引擎渲染，配纯代码合成原创轻爵士配乐与拟音）。如需下载无损感 1080p 60fps 母版，请前往 Release 获取 [Coal-Film.mp4](https://github.com/lan134342/Coal/releases/download/v1.0.0/Coal-Film.mp4) 或 720p 网页版 [Coal-Web.mp4](https://github.com/lan134342/Coal/releases/download/v1.0.0/Coal-Web.mp4)。
 
 ## 快速运行
 
