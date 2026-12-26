@@ -1,0 +1,15 @@
+# Build outputs
+build/
+*.obj
+*.res
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Python & misc caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
