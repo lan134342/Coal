@@ -18,6 +18,8 @@
   <a href="#从源码构建">从源码构建</a>
   &nbsp;·&nbsp;
   <a href="LICENSE">非商业使用协议</a>
+  &nbsp;·&nbsp;
+  <a href="https://linux.do/">LINUX DO 社区</a>
 </p>
 
 ---
@@ -88,7 +90,9 @@ build\Coal.exe --test-selection
 | `native/check.cpp` | 动作与渲染逻辑自检测试程序 |
 | `native/assets.py` | 生成 `coal.ico`、`pointer0~13.cur` 与 `coal.rc` 的可选脚本 |
 
-## 开源许可
+## 开源许可与社区
+
+本项目已在 [LINUX DO](https://linux.do/) 社区开源发布，感谢社区佬友的灵感与交流支持。
 
 本项目采用 **[Coal 非商业使用许可协议](LICENSE)**：
 
